@@ -18,28 +18,36 @@ Aplikasi Android berbasis **Jetpack Compose** dengan arsitektur **MVVM** yang te
 > Simpan file screenshot hasil running ke dalam folder `screenshots/` sesuai nama file di bawah ini agar gambar langsung tampil otomatis di halaman README GitHub.
 
 ### 1. Tampilan Awal Halaman Home
-![Halaman Home Awal](screenshots/01_halaman_home_awal.png)
+<img width="177" height="385" alt="image" src="https://github.com/user-attachments/assets/1580d00b-5c51-4068-b6d6-96e301e99824" />
+
 
 ### 2. Operasi Tambah Data Siswa (Halaman Entry)
-![Tambah Data Siswa](screenshots/02_tambah_siswa.png)
+<img width="199" height="410" alt="image" src="https://github.com/user-attachments/assets/9127da07-c29b-4ff7-a56e-1000076b2426" />
+
 
 ### 3. Hasil Daftar Siswa di Halaman Home (Read Data)
-![Daftar Siswa](screenshots/03_daftar_siswa.png)
+<img width="200" height="395" alt="image" src="https://github.com/user-attachments/assets/6d1ba7c3-d9f2-4ef6-9d4c-2a4ed160549a" />
+
 
 ### 4. Data Tersimpan di Firebase Firestore Console
-![Data Firestore](screenshots/04_firebase_firestore.png)
+<img width="957" height="440" alt="image" src="https://github.com/user-attachments/assets/249fbdfe-a381-4b93-82a7-43be3401574d" />
+
 
 ### 5. Operasi Lihat Detail Siswa (Halaman Detail)
-![Detail Siswa](screenshots/05_detail_siswa.png)
+<img width="186" height="405" alt="image" src="https://github.com/user-attachments/assets/d128e355-a92e-487d-88ee-82e19d631ed3" />
+
 
 ### 6. Operasi Edit Data Siswa (Halaman Edit)
-![Edit Siswa](screenshots/06_edit_siswa.png)
+<img width="196" height="400" alt="image" src="https://github.com/user-attachments/assets/6c0b5bed-a906-4214-ba32-e7ec5dc1c24c" />
+
 
 ### 7. Hasil Perubahan Data Siswa Setelah Diedit
-![Hasil Edit Siswa](screenshots/07_hasil_edit_siswa.png)
+<img width="180" height="407" alt="image" src="https://github.com/user-attachments/assets/6e7f0e72-61ff-4e1c-a9cc-06c6ec2e2c0d" />
 
 ### 8. Konfirmasi Hapus Data Siswa (Dialog Delete)
-![Konfirmasi Hapus Siswa](screenshots/08_konfirmasi_hapus.png)
+<img width="212" height="420" alt="image" src="https://github.com/user-attachments/assets/7cb258ff-fa82-4939-8b7d-eff71d1d5ae1" />
+
 
 ### 9. Hasil Daftar Siswa Setelah Data Dihapus
-![Hasil Hapus Siswa](screenshots/09_hasil_hapus_siswa.png)
+<img width="178" height="410" alt="image" src="https://github.com/user-attachments/assets/1f9bd09c-b5d4-4662-adb0-6bdb68c7fd34" />
+
