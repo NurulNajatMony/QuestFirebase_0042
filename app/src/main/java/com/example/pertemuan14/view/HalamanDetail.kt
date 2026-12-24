@@ -63,7 +63,7 @@ fun DetailSiswaScreen(
                 onClick = {
                     when (uiState) {
                         is StatusUIDetail.Success ->
-                            uiState.satuSiswa?.let { navigateToEditItem(it.id.toInt()) }
+                            navigateToEditItem(uiState.satusiswa!!.id.toInt())
                         else -> {}
                     }
                 },
