@@ -36,9 +36,11 @@ class DetailViewModel(savedStateHandle: SavedStateHandle, private val repository
             statusUIDetail = StatusUIDetail.Loading
             statusUIDetail = try {
                 StatusUIDetail.Success(satusiswa = repositorySiswa.getSatuSiswa(idSiswa))
-            } catch (e: IOException) {
+            }
+            catch (e: IOException) {
                 StatusUIDetail.Error
-            } catch (e: Exception) {
+            }
+            catch (e: Exception) {
                 StatusUIDetail.Error
             }
         }
