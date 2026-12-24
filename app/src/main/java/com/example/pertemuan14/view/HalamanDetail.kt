@@ -72,7 +72,7 @@ fun DetailSiswaScreen(
             ) {
                 Icon(
                     imageVector = Icons.Default.Edit,
-                    contentDescription = stringResource(R.string.edit),
+                    contentDescription = stringResource(R.string.update),
                 )
             }
         },
