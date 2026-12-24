@@ -13,7 +13,7 @@ import kotlinx.coroutines.launch
 import java.io.IOException
 
 sealed interface StatusUIDetail {
-    data class Success(val satuSiswa: Siswa?) : StatusUIDetail
+    data class Success(val satusiswa: Siswa?) : StatusUIDetail
     object Error : StatusUIDetail
     object Loading : StatusUIDetail
 }
