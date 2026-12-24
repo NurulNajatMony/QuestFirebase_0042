@@ -51,3 +51,16 @@ Aplikasi Android berbasis **Jetpack Compose** dengan arsitektur **MVVM** yang te
 ### 9. Hasil Daftar Siswa Setelah Data Dihapus
 <img width="178" height="410" alt="image" src="https://github.com/user-attachments/assets/1f9bd09c-b5d4-4662-adb0-6bdb68c7fd34" />
 
+
+**Activity 12 - Firebase 2**
+1. <img width="960" height="540" alt="Screenshot 2026-12-25 033845" src="https://github.com/user-attachments/assets/ed40a2a2-6b66-471d-8263-9b1387b6bd75" />
+2. <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/0afdbefa-0053-43de-94ab-15fe3ae41e8c" />
+3. <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/ab369447-8e03-4510-b01c-071d0911770a" />
+4. <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/7f3e44aa-5ac7-4fba-a1c2-ba6ca71357d8" />
+5. <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/e3a94a64-2fc8-4e72-8aa2-3e0441331fc3" />
+6. <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/dab60c7d-dd33-4f7d-8394-2dbcdc1fcb03" />
+7. <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/d951fea6-f3e9-4452-a4a7-de5553dfd7ec" />
+8. <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/b23ef7db-f0e7-4352-9fdf-570ab3769feb" />
+
+
+
