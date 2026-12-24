@@ -14,10 +14,7 @@ import com.example.pertemuan14.repositori.RepositorySiswa
 import com.example.pertemuan14.view.route.DestinasiDetail
 import kotlinx.coroutines.launch
 
-class EditViewModel(
-    savedStateHandle: SavedStateHandle,
-    private val repositorySiswa: RepositorySiswa
-) : ViewModel() {
+class EditViewModel(savedStateHandle: SavedStateHandle, private val repositorySiswa: RepositorySiswa) : ViewModel() {
     var uiStateSiswa by mutableStateOf(UIStateSiswa())
         private set
 
@@ -46,10 +43,7 @@ class EditViewModel(
     suspend fun editSatuSiswa() {
         if (validasiInput(uiStateSiswa.detailSiswa)) {
             try {
-                repositorySiswa.editSatuSiswa(
-                    idSiswa,
-                    uiStateSiswa.detailSiswa.toDataSiswa()
-                )
+                repositorySiswa.editSatuSiswa(idSiswa, uiStateSiswa.detailSiswa.toDataSiswa())
                 println("Update Sukses: $idSiswa")
             } catch (e: Exception) {
                 println("Update Error: ${e.message}")
