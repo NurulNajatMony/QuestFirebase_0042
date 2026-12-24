@@ -11,7 +11,7 @@ import com.example.pertemuan14.modeldata.UIStateSiswa
 import com.example.pertemuan14.modeldata.toDataSiswa
 import com.example.pertemuan14.modeldata.toUiStateSiswa
 import com.example.pertemuan14.repositori.RepositorySiswa
-import com.example.pertemuan14.view.route.DestinasiEdit
+import com.example.pertemuan14.view.route.DestinasiDetail
 import kotlinx.coroutines.launch
 
 class EditViewModel(
@@ -22,7 +22,7 @@ class EditViewModel(
         private set
 
     private val idSiswa: Long =
-        savedStateHandle.get<String>(DestinasiEdit.itemIdArg)?.toLong()
+        savedStateHandle.get<String>(DestinasiDetail.itemIdArg)?.toLong()
             ?: error("idSiswa tidak ditemukan di SavedStateHandle")
 
     init {
