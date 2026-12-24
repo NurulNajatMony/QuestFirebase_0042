@@ -18,10 +18,7 @@ sealed interface StatusUIDetail {
     object Loading : StatusUIDetail
 }
 
-class DetailViewModel(
-    savedStateHandle: SavedStateHandle,
-    private val repositorySiswa: RepositorySiswa
-) : ViewModel() {
+class DetailViewModel(savedStateHandle: SavedStateHandle, private val repositorySiswa: RepositorySiswa) : ViewModel() {
 
     private val idSiswa: Long =
         savedStateHandle.get<String>(DestinasiDetail.itemIdArg)?.toLong()
