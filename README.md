@@ -52,6 +52,10 @@ Aplikasi Android berbasis **Jetpack Compose** dengan arsitektur **MVVM** yang te
 <img width="178" height="410" alt="image" src="https://github.com/user-attachments/assets/1f9bd09c-b5d4-4662-adb0-6bdb68c7fd34" />
 
 
+
+
+
+
 **Activity 12 - Firebase 2**
 1. <img width="960" height="540" alt="Screenshot 2026-12-25 033845" src="https://github.com/user-attachments/assets/ed40a2a2-6b66-471d-8263-9b1387b6bd75" />
 2. <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/0afdbefa-0053-43de-94ab-15fe3ae41e8c" />
