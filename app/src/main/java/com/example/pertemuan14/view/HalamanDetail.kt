@@ -134,7 +134,7 @@ private fun BodyDetailDataSiswa(
 
 @Composable
 fun DetailDataSiswa(
-    siswa: Siswa,
+    siswa: Siswa?,
     modifier: Modifier = Modifier
 ) {
     Card(
@@ -152,7 +152,7 @@ fun DetailDataSiswa(
         ) {
             BarisDetailData(
                 labelResID = R.string.nama1,
-                itemDetail = siswa.nama,
+                itemDetail = siswa!!.nama,
                 modifier = Modifier.padding(
                     horizontal = dimensionResource(id = R.dimen.padding_medium)
                 )
