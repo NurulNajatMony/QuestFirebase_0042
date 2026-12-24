@@ -16,6 +16,7 @@
     <string name="required_field">* required fields</string>
     <string name="btn_submit">Submit</string>
     <string name="edit">Edit Siswa</string>
+    <string name="update">Edit Siswa</string>
     <string name="delete">Delete</string>
     <string name="attention">Perhatian</string>
     <string name="tanya">Apakah Anda yakin ingin menghapus data ini?</string>
