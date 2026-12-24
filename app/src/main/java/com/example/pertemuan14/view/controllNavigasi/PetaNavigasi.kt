@@ -30,11 +30,7 @@ fun HostNavigasi(
     navController: NavHostController,
     modifier: Modifier = Modifier
 ) {
-    NavHost(
-        navController = navController,
-        startDestination = DestinasiHome.route,
-        modifier = Modifier
-    ) {
+    NavHost(navController = navController, startDestination = DestinasiHome.route, modifier = Modifier) {
         composable(DestinasiHome.route) {
             HomeScreen(
                 navigateToItemEntry = { navController.navigate(DestinasiEntry.route) },
@@ -50,9 +46,7 @@ fun HostNavigasi(
         }
         composable(
             DestinasiDetail.routeWithArgs,
-            arguments = listOf(navArgument(DestinasiDetail.itemIdArg) {
-                type = NavType.StringType
-            })
+            arguments = listOf(navArgument(DestinasiDetail.itemIdArg) { type = NavType.StringType })
         ) {
             DetailSiswaScreen(
                 navigateToEditItem = { navController.navigate("${DestinasiEdit.route}/$it") },
@@ -61,9 +55,7 @@ fun HostNavigasi(
         }
         composable(
             DestinasiEdit.routeWithArgs,
-            arguments = listOf(navArgument(DestinasiEdit.itemIdArg) {
-                type = NavType.StringType
-            })
+            arguments = listOf(navArgument(DestinasiEdit.itemIdArg) { type = NavType.StringType })
         ) {
             EditSiswaScreen(
                 navigateBack = { navController.navigate(DestinasiHome.route) },
