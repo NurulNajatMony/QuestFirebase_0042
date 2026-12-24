@@ -27,9 +27,8 @@ class EditViewModel(
 
     init {
         viewModelScope.launch {
-            repositorySiswa.getSatuSiswa(idSiswa)?.let { siswa ->
-                uiStateSiswa = siswa.toUiStateSiswa(true)
-            }
+            uiStateSiswa = repositorySiswa.getSatuSiswa(idSiswa)!!
+                .toUiStateSiswa(true)
         }
     }
 
